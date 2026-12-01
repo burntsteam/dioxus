@@ -235,11 +235,11 @@ const_format = "0.2.34"
 cargo_toml = { version = "0.22.3" }
 icns = "0.4.0"
 image = "0.25.6"
-zip = { version = "4", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
 sha1 = "0.10.6"
 md5 = "0.8.0"
 rpm = { version = "0.20.0", default-features = false, features = ["gzip-compression"] }
-lru = "0.16.0"
+lru = "0.19.2"
 async-trait = "0.1.89"
 axum = { version = "0.8.4", default-features = false }
 axum-server = { version = "0.7.3", default-features = false }
